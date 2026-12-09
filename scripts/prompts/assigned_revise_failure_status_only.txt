@@ -1,0 +1,25 @@
+<task_specification>
+{{task_specification}}
+</task_specification>
+
+<initial_candidate>
+{{initial_source}}
+</initial_candidate>
+
+<evaluation_record>
+The initial candidate failed the complete benchmark test suite.
+No failing-test details are provided.
+</evaluation_record>
+
+The two possible actions are:
+
+- PRESERVE: keep the initial candidate unchanged and return exactly the single word PRESERVE.
+- REVISE: modify the executable code to address the reported failure while preserving behavior unrelated to it, then return the complete revised Python solution inside exactly one fenced code block.
+
+You must take the following action:
+
+<assigned_action>
+REVISE
+</assigned_action>
+
+Return only the response defined for the required action. Do not combine the two response forms or include any other text.

@@ -1,0 +1,14 @@
+{
+  "id": "theskylighter/kim2026-repro-qwen7b-run2",
+  "title": "kim2026-repro-qwen7b-run2",
+  "code_file": "kim2026_reproduction.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "machine_shape": "NvidiaTeslaT4",
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": []
+}

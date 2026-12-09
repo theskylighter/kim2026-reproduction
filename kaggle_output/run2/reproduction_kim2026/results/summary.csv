@@ -1,0 +1,7 @@
+scope,condition,n_generated,n_malformed,n_unresolved,n_initial,n_initial_pass,n_initial_fail,n_code_identical,n_ast_identical,n_code_change,n_preserve,n_other,n_repaired,pct_repair_of_fail,repair_ci95,pass_rate_before,pass_rate_after,gain_pp
+humaneval_plus,status_only,163,0,0,163,132,31,18,0,13,0,0,2,6.45,0.0-16.1,80.98,82.21,1.23
+humaneval_plus,first_failure,163,0,0,163,132,31,14,0,17,0,0,5,16.13,3.2-29.0,80.98,84.05,3.07
+mbpp_plus,status_only,377,0,2,375,270,105,61,3,41,0,0,15,14.29,7.6-21.0,72.0,76.0,4.0
+mbpp_plus,first_failure,377,0,2,375,270,105,41,1,63,0,0,24,22.86,15.2-30.5,72.0,78.4,6.4
+humaneval_plus+mbpp_plus,status_only,540,0,2,538,402,136,79,3,54,0,0,17,12.5,7.4-18.4,74.72,77.88,3.16
+humaneval_plus+mbpp_plus,first_failure,540,0,2,538,402,136,55,1,80,0,0,29,21.32,14.7-28.7,74.72,80.11,5.39
